@@ -1,6 +1,6 @@
 name: media_picker
 description: Unified media management for Flutter. Pick images, videos, and documents from camera, gallery, or files with a single API.
-version: 1.1.0
+version: 1.1.1
 homepage: https://github.com/CosmosExmo/media_picker
 
 publish_to: none
@@ -43,7 +43,7 @@ dependencies:
   camerawesome:
     git:
       url: https://github.com/CosmosExmo/CamerAwesome.git
-      ref: 2.5.0-cosmos.1
+      ref: 2.5.0-cosmos.2
 
   # Web
   file_picker: ^13.1.0

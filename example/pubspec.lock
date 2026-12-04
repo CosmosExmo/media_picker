@@ -45,8 +45,8 @@ packages:
     dependency: transitive
     description:
       path: "."
-      ref: "2.5.0-cosmos.1"
-      resolved-ref: "2ec0a6ed8b7d5dc4340a41306b3364be8896e929"
+      ref: "2.5.0-cosmos.2"
+      resolved-ref: "3b1e5aa3aacb804c2e45deb882a2ad03bcc0285a"
       url: "https://github.com/CosmosExmo/CamerAwesome.git"
     source: git
     version: "2.5.0"
@@ -559,7 +559,7 @@ packages:
       path: ".."
       relative: true
     source: path
-    version: "1.1.0"
+    version: "1.1.1"
   meta:
     dependency: transitive
     description:
